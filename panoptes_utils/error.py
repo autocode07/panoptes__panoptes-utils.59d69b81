@@ -7,7 +7,6 @@ class PanError(Exception):
     """ Base class for Panoptes errors """
 
     def __init__(self, msg=None, exit=False):
-        self.msg = msg
 
         if self.msg:
             logging.error(str(self))
